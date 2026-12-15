@@ -1,7 +1,21 @@
-# 标书拆解自查 · Bid Decompose Self Check
+# bid-decompose-selfcheck
 
-免费自查：一本标书能拆几段、哪几段风险高、3 条常见废标雷点。
+> Bid Decompose Self Check — an Agent skill package compliant with the `SKILL.md` specification.
 
-输入标书目录 → 输出拆段数量＋高风险段＋废标雷点。完整分段方案见「分段投标方案」。
+Self-check a tender: how many segments, which are risky, three common rejection traps.
 
-硬边界：不代写、不代投、不承诺中标、不做报关退税外汇核销。
+## What this skill does
+
+Self-check a tender: how many segments, which are risky, three common rejection traps.
+
+## Usage
+
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
+
+## About
+
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
+
+---
+
+See [SKILL.md](SKILL.md) for the full capability description.
